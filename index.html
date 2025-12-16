@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Chess Match Chronicles</title>
+    
+    <!-- Preload critical modules to speed up initial load -->
+    <link rel="modulepreload" href="https://esm.sh/react@18.3.1">
+    <link rel="modulepreload" href="https://esm.sh/react-dom@18.3.1/client">
+    <link rel="modulepreload" href="https://esm.sh/framer-motion@11.0.8">
+    
+    <!-- Tailwind CSS (JIT Compiler) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@400;600&display=swap');
+      
+      /* Mobile Optimization Resets */
+      * {
+        -webkit-tap-highlight-color: transparent; /* Removes blue box on tap */
+        -webkit-touch-callout: none; /* Disables long-press context menu */
+        user-select: none; /* Disables text selection */
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #0f172a;
+        color: white;
+        overscroll-behavior: none; /* Prevents "pull to refresh" */
+        touch-action: none; /* Global touch lock */
+      }
+      
+      h1, h2, h3 {
+        font-family: 'Cinzel', serif;
+      }
+      
+      .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+    </style>
+    
+    <!-- Optimized Import Map using esm.sh for faster global distribution -->
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+    "clsx": "https://esm.sh/clsx@2.1.0",
+    "framer-motion": "https://esm.sh/framer-motion@11.0.8",
+    "lucide-react": "https://esm.sh/lucide-react@0.344.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
